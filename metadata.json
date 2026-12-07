@@ -1,0 +1,6 @@
+{
+  "name": "TED Mezunlar Popüler Müzik Korosu",
+  "description": "TED Mezunlar Popüler Müzik Korosu için mobil öncelikli repertuvar, konser playlisti, üye kayıt ve şarkı tavsiye uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
